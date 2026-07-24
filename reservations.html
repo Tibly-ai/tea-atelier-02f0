@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservations — The Tea Atelier</title>
+<meta name="description" content="Secure your table or book a private sensory tasting session at our quiet garden tearoom in Chelsea. Experience the slow art of rare whole-leaf teas.">
+<link rel="canonical" href="https://tea-atelier-02f0.sites.tibly.ai/reservations">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tea-atelier-02f0.sites.tibly.ai/reservations">
+<meta property="og:site_name" content="The Tea Atelier">
+<meta property="og:title" content="Reservations — The Tea Atelier">
+<meta property="og:description" content="Secure your table or book a private sensory tasting session at our quiet garden tearoom in Chelsea. Experience the slow art of rare whole-leaf teas.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<!-- block:header -->
+<header class="sticky top-0 z-50 w-full bg-brand-50/90 backdrop-blur-md border-b border-brand-200/50">
+  <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+    <div class="flex items-center">
+      <a href="/" class="group flex items-baseline gap-2">
+        <span class="font-display text-2xl tracking-tight text-ink" data-tibly-field="business-name">The Tea Atelier</span>
+        <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+      </a>
+    </div>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex items-center space-x-10">
+      <a href="/" class="font-body text-xs uppercase tracking-widest text-ink/70 hover:text-brand-600 transition-colors duration-200 py-2">Home</a>
+      <a href="/menu" class="font-body text-xs uppercase tracking-widest text-ink/70 hover:text-brand-600 transition-colors duration-200 py-2">The Menu</a>
+      <a href="/about" class="font-body text-xs uppercase tracking-widest text-ink/70 hover:text-brand-600 transition-colors duration-200 py-2">Our Story</a>
+      <a href="/reservations" class="font-body text-xs uppercase tracking-widest text-ink/70 hover:text-brand-600 transition-colors duration-200 py-2">Reservations</a>
+    </nav>
+
+    <!-- CTAs -->
+    <div class="flex items-center gap-4">
+      <a href="/reservations" class="hidden sm:inline-flex btn btn-secondary px-5 py-2.5 text-[10px]">Reserve a Table</a>
+      
+      <!-- Mobile menu toggle (CSS target or pure utility driven) -->
+      <button type="button" class="md:hidden p-2 text-ink" aria-label="Toggle Menu">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+<!-- /block:header -->
+<!-- block:statement-hero -->
+<section class="relative bg-brand-50 pt-20 pb-16 md:pt-32 md:pb-24 border-b border-brand-200" data-block="statement-hero">
+  <div class="max-w-7xl mx-auto px-6">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+      
+      <!-- Left side: Large editorial typography statement -->
+      <div class="lg:col-span-7 flex flex-col justify-center">
+        <span class="font-body text-[10px] uppercase tracking-[0.25em] text-brand-600 font-semibold mb-6 block">Quiet Sanctuary</span>
+        <h1 class="font-display text-5xl md:text-7xl lg:text-8xl tracking-tight text-ink leading-[0.9] mb-8">
+          Time is our primary <span class="italic text-brand-600">ingredient.</span>
+        </h1>
+        <p class="font-body text-base md:text-lg text-ink/80 leading-relaxed max-w-xl mb-6">
+          To preserve the quiet contemplation that fine tea demands, we limit daily guest seating within our Chelsea salon and rear glasshouse garden. We welcome reservations for afternoon tea services and private sensory tastings.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 pt-4 border-t border-brand-200">
+          <div class="flex-1">
+            <span class="block font-body text-[10px] uppercase tracking-wider text-brand-600 font-bold mb-1">Tasting Salon Hours</span>
+            <p class="font-body text-sm text-ink/70" data-tibly-field="hours">Wednesday through Sunday, 11:00 am until 7:00 pm</p>
+          </div>
+          <div class="flex-1">
+            <span class="block font-body text-[10px] uppercase tracking-wider text-brand-600 font-bold mb-1">Our Location</span>
+            <p class="font-body text-sm text-ink/70" data-tibly-field="address">148 Cadogan Place, Chelsea, London SW1X 9PJ</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right side: Clean, integrated live booking component -->
+      <div class="lg:col-span-5 bg-brand-100 p-8 border border-brand-200 rounded-sm shadow-sm">
+        <h2 class="font-display text-2xl text-ink mb-2">Select Your Journey</h2>
+        <p class="font-body text-xs text-ink/60 mb-8 uppercase tracking-widest">Real-Time Table Availability</p>
+        
+        <!-- Live Tibly booking calendar slot picker placeholder -->
+        <div data-tibly-booking class="min-h-[400px] flex flex-col justify-center items-center text-center p-6 bg-brand-50 border border-dashed border-brand-300 rounded-sm">
+          <svg class="w-8 h-8 text-brand-600 mb-4 animate-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5m-9-6h.008v.008H12v-.008zM12 15h.008v.008H12V15zm0 2.25h.008v.008H12v-.008zM9.75 15h.008v.008H9.75V15zm0 2.25h.008v.008H9.75v-.008zM7.5 15h.008v.008H7.5V15zm0 2.25h.008v.008H7.5v-.008zm6.75-4.5h.008v.008h-.008v-.008zm0 2.25h.008v.008h-.008V15zm0 2.25h.008v.008h-.008v-.008zm2.25-4.5h.008v.008H16.5v-.008zm0 2.25h.008v.008H16.5V15z"></path>
+          </svg>
+          <p class="font-body text-sm text-ink font-medium">Online booking is loading</p>
+          <p class="font-body text-xs text-ink/60 mt-1">Please call us at <span data-tibly-field="phone">+44 (0) 20 7555 0143</span> if it does not appear.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /block:statement-hero -->
+<!-- block:feature-rows -->
+<section class="bg-brand-100 py-24 md:py-32 border-b border-brand-200" data-block="feature-rows">
+  <div class="max-w-7xl mx-auto px-6">
+    
+    <!-- Section Header (Asymmetric) -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-20">
+      <div class="lg:col-span-5">
+        <h2 class="font-display text-4xl md:text-5xl text-ink tracking-tight leading-none">Choose Your Experience</h2>
+      </div>
+      <div class="lg:col-span-7">
+        <p class="font-body text-base text-ink/70 leading-relaxed max-w-xl">
+          Whether seeking a solitary hour of quiet study with an ancient raw Puerh, or hosting a structured celebration with our signature tea pairings, we craft tailored experiences for every depth of appreciation.
+        </p>
+      </div>
+    </div>
+
+    <!-- The Rows: Massive Serialized Numbers + Editorial Layout -->
+    <div class="space-y-24">
+      
+      <!-- Experience 01 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-brand-200 pt-12">
+        <div class="lg:col-span-2">
+          <span class="font-display text-7xl md:text-8xl lg:text-9xl text-brand-600/30 block select-none">01</span>
+        </div>
+        <div class="lg:col-span-5">
+          <h3 class="font-display text-2xl md:text-3xl text-ink mb-4">The Garden Glasshouse</h3>
+          <p class="font-body text-sm md:text-base text-ink/80 leading-relaxed mb-6">
+            An airy sanctuary nestled amongst jasmine vines and historic brickwork. Perfect for our classical afternoon tea flight, which pair three distinct seasonal harvests with artisanal botanical pastries curated by our resident pastry chef.
+          </p>
+          <ul class="space-y-2 font-body text-xs uppercase tracking-wider text-ink/70">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span> 90-minute table duration</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span> Traditional and herbal selections</li>
+          </ul>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="aspect-4/3 overflow-hidden rounded-sm bg-brand-200 border border-brand-200/50">
+            <img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&q=80&w=800" alt="Sunlit indoor glasshouse tearoom with soft green foliage and linen table settings" class="w-full h-full object-cover grayscale-[10%] hover:scale-105 transition-transform duration-700 ease-out">
+          </div>
+        </div>
+      </div>
+
+      <!-- Experience 02 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center border-t border-brand-200 pt-12">
+        <div class="lg:col-span-2 lg:order-last">
+          <span class="font-display text-7xl md:text-8xl lg:text-9xl text-brand-600/30 block select-none lg:text-right">02</span>
+        </div>
+        <div class="lg:col-span-5 lg:order-2">
+          <h3 class="font-display text-2xl md:text-3xl text-ink mb-4">Bespoke Sensory Tasting</h3>
+          <p class="font-body text-sm md:text-base text-ink/80 leading-relaxed mb-6">
+            A private session hosted in our timber-paneled rear room. Guided by our resident tea sommelier, you will journey through five rare single-origin raw teas sourced directly from protected high-altitude terraces in Yunnan and Uji.
+          </p>
+          <ul class="space-y-2 font-body text-xs uppercase tracking-wider text-ink/70">
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent-500"></span> Scent analysis and clay vessel comparisons</li>
+            <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-accent-500"></span> Maximum 4 guests per session</li>
+          </ul>
+        </div>
+        <div class="lg:col-span-5 lg:order-1">
+          <div class="aspect-4/3 overflow-hidden rounded-sm bg-brand-200 border border-brand-200/50">
+            <img src="https://images.unsplash.com/photo-1597481499750-3e6b22637e12?auto=format&fit=crop&q=80&w=800" alt="Minimalist tea master pouring hot water from a ceramic kettle into a clay teapot during a ceremony" class="w-full h-full object-cover grayscale-[10%] hover:scale-105 transition-transform duration-700 ease-out">
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- /block:feature-rows -->
+<!-- block:editorial-cta -->
+<section class="bg-brand-900 text-brand-50 py-24 md:py-32" data-block="editorial-cta">
+  <div class="max-w-4xl mx-auto px-6 text-center">
+    <span class="font-body text-[10px] uppercase tracking-[0.25em] text-brand-300 font-semibold mb-6 block">Private Hire &amp; Masterclasses</span>
+    <h2 class="font-display text-4xl md:text-6xl text-brand-50 tracking-tight leading-tight mb-8">
+      Host an exclusive gathering at the Atelier
+    </h2>
+    <p class="font-body text-base md:text-lg text-brand-200 leading-relaxed max-w-2xl mx-auto mb-12">
+      From intimate weddings to bespoke corporate tea education, we configure our botanical glasshouse and library for private gatherings. Let us curate a menu tailored to your guests.
+    </p>
+
+    <!-- Bespoke Inquiry Form -->
+    <div class="bg-brand-800 p-8 md:p-12 border border-brand-700 text-left rounded-sm max-w-2xl mx-auto">
+      <h3 class="font-display text-xl text-brand-50 mb-6 pb-4 border-b border-brand-700">Private Gathering Inquiry</h3>
+      
+      <form method="POST" action="https://api.tibly.ai/api/public/site-forms" class="space-y-6">
+        <input type="hidden" name="_page" value="/reservations">
+        <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label for="name" class="block font-body text-[10px] uppercase tracking-wider text-brand-300 mb-2">Your Name</label>
+            <input type="text" id="name" name="name" required class="w-full bg-brand-900 border border-brand-700 rounded-sm px-4 py-3 text-brand-50 font-body text-sm focus:outline-none focus:border-brand-600 transition-colors">
+          </div>
+          <div>
+            <label for="email" class="block font-body text-[10px] uppercase tracking-wider text-brand-300 mb-2">Email Address</label>
+            <input type="email" id="email" name="email" required class="w-full bg-brand-900 border border-brand-700 rounded-sm px-4 py-3 text-brand-50 font-body text-sm focus:outline-none focus:border-brand-600 transition-colors">
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div>
+            <label for="guests" class="block font-body text-[10px] uppercase tracking-wider text-brand-300 mb-2">Approximate Guest Count</label>
+            <input type="text" id="guests" name="guests" placeholder="e.g. 12 guests" class="w-full bg-brand-900 border border-brand-700 rounded-sm px-4 py-3 text-brand-50 font-body text-sm focus:outline-none focus:border-brand-600 transition-colors">
+          </div>
+          <div>
+            <label for="date" class="block font-body text-[10px] uppercase tracking-wider text-brand-300 mb-2">Proposed Date</label>
+            <input type="text" id="date" name="proposed_date" placeholder="e.g. October 14, 2026" class="w-full bg-brand-900 border border-brand-700 rounded-sm px-4 py-3 text-brand-50 font-body text-sm focus:outline-none focus:border-brand-600 transition-colors">
+          </div>
+        </div>
+
+        <div>
+          <label for="message" class="block font-body text-[10px] uppercase tracking-wider text-brand-300 mb-2">Describe Your Occasion</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Tell us about the desired flow of your gathering, specific tea requests, or pairing details..." class="w-full bg-brand-900 border border-brand-700 rounded-sm px-4 py-3 text-brand-50 font-body text-sm focus:outline-none focus:border-brand-600 transition-colors"></textarea>
+        </div>
+
+        <div class="pt-2">
+          <button type="submit" class="w-full btn btn-primary py-4">Send Atelier Inquiry</button>
+        </div>
+      </form>
+    </div>
+
+  </div>
+</section>
+<!-- /block:editorial-cta -->
+<!-- block:footer -->
+<footer class="bg-brand-900 text-brand-100 border-t border-brand-800">
+  <div class="max-w-7xl mx-auto px-6 py-16 md:py-24">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-8 lg:gap-16 pb-16 border-b border-brand-800">
+      
+      <!-- Column 1: Brand & Identity -->
+      <div class="md:col-span-4 flex flex-col space-y-6">
+        <div class="flex items-baseline gap-2">
+          <span class="font-display text-3xl tracking-tight text-brand-50" data-tibly-field="business-name">The Tea Atelier</span>
+          <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+        </div>
+        <p class="font-body text-sm text-brand-300 leading-relaxed max-w-sm">
+          An independent culinary salon dedicated to the slow preservation of rare whole-leaf teas and bespoke pairing flights.
+        </p>
+        <div data-tibly-field="links" class="flex items-center space-x-4 pt-2">
+          <a href="#" class="text-brand-300 hover:text-brand-600 transition-colors duration-200" aria-label="Instagram">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          </a>
+          <a href="#" class="text-brand-300 hover:text-brand-600 transition-colors duration-200" aria-label="Journal">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Column 2: Navigation -->
+      <div class="md:col-span-3 md:col-start-6 flex flex-col space-y-4">
+        <h4 class="font-body text-[10px] uppercase tracking-widest text-brand-300 font-semibold">Explore</h4>
+        <ul class="space-y-3">
+          <li><a href="/" class="font-body text-sm text-brand-100 hover:text-brand-600 transition-colors">Home</a></li>
+          <li><a href="/menu" class="font-body text-sm text-brand-100 hover:text-brand-600 transition-colors">The Menu</a></li>
+          <li><a href="/about" class="font-body text-sm text-brand-100 hover:text-brand-600 transition-colors">Our Story</a></li>
+          <li><a href="/reservations" class="font-body text-sm text-brand-100 hover:text-brand-600 transition-colors">Reservations</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact & Location -->
+      <div class="md:col-span-4 flex flex-col space-y-4">
+        <h4 class="font-body text-[10px] uppercase tracking-widest text-brand-300 font-semibold">The Salon</h4>
+        <div class="space-y-3 font-body text-sm text-brand-300">
+          <p class="flex flex-col">
+            <span class="text-brand-50" data-tibly-field="address">148 Cadogan Place, Chelsea, London SW1X 9PJ</span>
+          </p>
+          <p class="flex flex-col">
+            <a href="tel:+442075550143" class="text-brand-50 hover:text-brand-600 transition-colors" data-tibly-field="phone">+44 (0) 20 7555 0143</a>
+            <a href="mailto:salon@theteaatelier.co.uk" class="text-brand-100 hover:text-brand-600 transition-colors" data-tibly-field="email">salon@theteaatelier.co.uk</a>
+          </p>
+          <p class="text-xs pt-1 border-t border-brand-800/60">
+            <span class="block text-[10px] uppercase tracking-wider text-brand-300">Hours</span>
+            <span data-tibly-field="hours">Wednesday through Sunday, 11:00 am until 7:00 pm</span>
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-brand-300/60 font-body">
+      <p>&copy; 2026 <span data-tibly-field="business-name">The Tea Atelier</span>. All culinary rights reserved.</p>
+      <p class="mt-2 sm:mt-0">Crafted for slower living.</p>
+    </div>
+  </div>
+</footer>
+<!-- /block:footer -->
+  <script async src="https://api.tibly.ai/widget/v1.js"></script>
+</body>
+</html>
